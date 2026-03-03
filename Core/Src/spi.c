@@ -21,7 +21,6 @@
 #include "spi.h"
 
 /* USER CODE BEGIN 0 */
-#include "ssd1322_double_buffer.h"
 
 /* USER CODE END 0 */
 
@@ -136,25 +135,5 @@ void HAL_SPI_MspDeInit(SPI_HandleTypeDef* spiHandle)
 }
 
 /* USER CODE BEGIN 1 */
-
-/**
- * @brief  SPI DMA 传输完成回调
- */
-void HAL_SPI_TxCpltCallback(SPI_HandleTypeDef *hspi)
-{
-    if (hspi->Instance == SPI1) {
-        OLED_DMA_TxCpltCallback();
-    }
-}
-
-/**
- * @brief  SPI DMA 传输错误回调
- */
-void HAL_SPI_ErrorCallback(SPI_HandleTypeDef *hspi)
-{
-    if (hspi->Instance == SPI1) {
-        OLED_DMA_TxErrorCallback();
-    }
-}
 
 /* USER CODE END 1 */

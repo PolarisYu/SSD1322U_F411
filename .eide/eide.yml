@@ -27,6 +27,7 @@ targets:
         - Drivers/CMSIS/Include
         - Drivers/STM32F4xx_HAL_Driver/Inc
         - Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+        - Drivers/SSD1322
       libList: []
     excludeList: []
     toolchain: GCC

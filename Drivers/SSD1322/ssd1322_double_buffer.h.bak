@@ -2,6 +2,7 @@
 #define __SSD1322_DOUBLEBUFFER_H
 
 #include "stm32f4xx_hal.h"
+
 #include "gpio.h"
 #include "ssd1322_font.h"
 
